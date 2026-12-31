@@ -1,0 +1,22 @@
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android" android:layout_width="match_parent" android:layout_height="match_parent">
+  <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical" android:padding="16dp">
+    <androidx.media3.ui.PlayerView android:id="@+id/video" android:layout_width="match_parent" android:layout_height="200dp"/>
+    <TextView android:id="@+id/status" android:layout_width="match_parent" android:layout_height="wrap_content"/>
+    <Button android:id="@+id/pickMedia" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Pick Media"/>
+    <Button android:id="@+id/pickSub" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Pick Subtitle (.srt/.vtt)"/>
+    <Button android:id="@+id/play" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Play / Pause"/>
+    <SeekBar android:id="@+id/seek" android:layout_width="match_parent" android:layout_height="wrap_content"/>
+    <TextView android:id="@+id/time" android:layout_width="match_parent" android:layout_height="wrap_content"/>
+    <Button android:id="@+id/overlay" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Turn Overlay On"/>
+    <RadioGroup android:id="@+id/mode" android:layout_width="match_parent" android:layout_height="wrap_content">
+      <RadioButton android:id="@+id/floating" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Floating Window"/>
+      <RadioButton android:id="@+id/movie" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Movie Overlay"/>
+    </RadioGroup>
+    <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Background opacity (floating; 0 = transparent)"/>
+    <SeekBar android:id="@+id/alpha" android:layout_width="match_parent" android:layout_height="wrap_content" android:max="100"/>
+    <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Font size"/>
+    <SeekBar android:id="@+id/font" android:layout_width="match_parent" android:layout_height="wrap_content" android:max="36"/>
+    <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Vertical offset (movie mode)"/>
+    <SeekBar android:id="@+id/offset" android:layout_width="match_parent" android:layout_height="wrap_content" android:max="400"/>
+  </LinearLayout>
+</ScrollView>
