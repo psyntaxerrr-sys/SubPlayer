@@ -2,6 +2,9 @@
   <h1>SubPlayer</h1>
   <p>A short one-line description of what SubPlayer does.</p>
 
+  ![Kotlin](https://img.shields.io/badge/Kotlin-100%25-7F52FF?logo=kotlin&logoColor=white)
+  ![Platform](https://img.shields.io/badge/Platform-Android-3DDC84?logo=android&logoColor=white)
+  ![Release](https://img.shields.io/github/v/release/psyntaxerrr-sys/SubPlayer)
 </div>
 
 ## Screenshots
