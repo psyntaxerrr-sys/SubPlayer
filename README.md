@@ -1,6 +1,6 @@
 <div align="center">
   <h1>SubPlayer</h1>
-  <p>A IS A SIMPLE OPEN SOURCE SUBTITITLE MEDIA BACKGROUND PLAYER.</p>
+  <p>SIMPLE OPEN SOURCE SUBTITITLE MEDIA BACKGROUND PLAYER.</p>
 
   ![Kotlin](https://img.shields.io/badge/Kotlin-100%25-7F52FF?logo=kotlin&logoColor=white)
   ![Platform](https://img.shields.io/badge/Platform-Android-3DDC84?logo=android&logoColor=white)
